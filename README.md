@@ -42,7 +42,7 @@ Netlify Forms is included on the credit-based Free plan. Hosting and production 
 
 ## Screening checklist
 
-- Responsive header, hero, service cards, process, inquiry form and footer
+- Responsive header, CSS hero, service cards, fictional Forma concept, process, inquiry form and footer
 - Mobile navigation, section anchors, skip link, keyboard focus and reduced-motion support
 - Required fields, email and phone checks, submission lock, loading feedback and recoverable errors
 - Browser-only demo storage and Netlify Forms configuration

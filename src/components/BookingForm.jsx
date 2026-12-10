@@ -110,18 +110,18 @@ export default function BookingForm() {
   }
 
   return (
-    <section id="contact" className="contact" aria-labelledby="contact-title">
+    <section id="contact" className="contact" tabIndex={-1} aria-labelledby="contact-title">
       <div className="shell contact-grid">
-        <div className="contact-copy">
-          <p className="eyebrow"><span /> Contact</p>
-          <h2 id="contact-title">Let’s talk about<br /> your project.</h2>
-          <p>Tell us what you have in mind. We’ll use your brief to prepare for a free consultation and get in touch to confirm availability.</p>
+        <div className="contact-copy" data-reveal>
+          <p className="eyebrow"><span /> Consultation</p>
+          <h2 id="contact-title">Let’s make your next move.</h2>
+          <p>Tell us what you’re building and where you’d like help. We’ll review your brief before we get in touch to arrange a free consultation.</p>
           <div className="contact-note"><CalendarDays size={22} aria-hidden="true" /><div><strong>Free consultation</strong><p>Suggest a date that works for you.</p></div></div>
         </div>
-        <form className="booking-form" name={formName} method="post" noValidate onSubmit={onSubmit} onChange={clearFieldError}>
+        <form className="booking-form" data-reveal name={formName} method="post" noValidate onSubmit={onSubmit} onChange={clearFieldError}>
           <input type="hidden" name="form-name" value={formName} />
           <div hidden><label>Leave this blank <input name="bot-field" tabIndex={-1} autoComplete="off" /></label></div>
-          <h3>Project inquiry</h3>
+          <h3>Tell us about your project</h3>
           <p className="form-intro">Fields marked with an asterisk are required.</p>
           {!live && <p className="demo-note"><strong>Demo mode.</strong> Your inquiry stays in this browser tab. Use sample details.</p>}
           <fieldset disabled={busy} className="fields" aria-label="Project inquiry details">

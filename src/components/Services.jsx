@@ -1,27 +1,27 @@
 import { PanelsTopLeft, CodeXml, Waypoints } from 'lucide-react'
 
 const services = [
-  { icon: PanelsTopLeft, name: 'Web Design', description: 'Distinctive, intuitive websites that make your offer clear and give people a reason to explore.' },
-  { icon: CodeXml, name: 'Web Development', description: 'Fast, accessible builds that work across devices and are easy for your team to maintain.' },
-  { icon: Waypoints, name: 'Digital Strategy', description: 'A focused plan for your audience, content and priorities before you invest in the build.' },
+  { icon: PanelsTopLeft, name: 'Digital Experience Design', description: 'Make your offer easy to understand with a distinctive visual identity, clear journeys and intuitive interfaces.' },
+  { icon: CodeXml, name: 'Web Development', description: 'Launch a fast, accessible website with a maintainable foundation that can evolve with your business.' },
+  { icon: Waypoints, name: 'Brand & Digital Strategy', description: 'Define your audience, sharpen your positioning and decide where to invest before you start building.' },
 ]
 
 export default function Services() {
   return (
-    <section className="services" id="services" aria-labelledby="services-title">
+    <section className="services" id="services" tabIndex={-1} aria-labelledby="services-title">
       <div className="shell section-space">
-        <div className="section-heading">
+        <div className="section-heading" data-reveal>
           <div><p className="eyebrow"><span /> Services</p><h2 id="services-title">What we do</h2></div>
-          <p>Bring us in for a specific challenge or work with us from strategy through launch.</p>
+          <p>Work with us on a specific challenge or bring us in from the first conversation through launch.</p>
         </div>
-        <div className="service-grid">
-          {services.map(({ icon: Icon, name, description }) => (
-            <article key={name}>
-              <div className="service-icon"><Icon size={22} aria-hidden="true" /></div>
+        <ol className="service-grid" data-reveal>
+          {services.map(({ icon: Icon, name, description }, index) => (
+            <li key={name}>
+              <div className="service-top"><div className="service-icon"><Icon size={25} aria-hidden="true" /></div><span aria-hidden="true">0{index + 1}</span></div>
               <h3>{name}</h3><p>{description}</p>
-            </article>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   )
